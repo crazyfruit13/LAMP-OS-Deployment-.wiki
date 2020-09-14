@@ -1,7 +1,7 @@
 
 # Server
 
-###PROXMOX
+### PROXMOX
 
 ### Linux
 
@@ -13,7 +13,7 @@
 
 #Network
 
-###Pfsense
+### Pfsense
 
-###VYOS
+### VYOS
 
