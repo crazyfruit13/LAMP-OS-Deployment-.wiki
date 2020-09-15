@@ -1,4 +1,4 @@
-![](https://imgur.com/RqKVRod.png)
+![](https://imgur.com/zclK7Me.png)
 # Virtual Machines
 Our server will be utilizing virtualized workspaces to run many services and Operating Systems at once. This will allow us to mimic an enterprise set-up with a single physical server.
 ### PROXMOX
