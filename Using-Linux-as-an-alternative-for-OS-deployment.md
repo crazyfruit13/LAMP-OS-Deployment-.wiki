@@ -6,7 +6,7 @@ PROXMOX is the operating system that our server will be running to create and ma
 ### LAMP
 Why LAMP? LAMP is an incredibly versatile web service stack that we can use as the backbone for our OS deployment server alongside other applications that the enterprise may require. 
 ### Windows Server
-Windows Server will still be required to deploy the Operating System, but with a powerful Linux backbone, our server is capable of doing much more for the business.
+Windows Server will still be required to deploy the desktop Operating Systems, but with a powerful Linux backbone, our server is capable of doing much more for the business.
 # Client
 ### Windows Desktops
 Throughout our testing, utilizing a variety of computers to check connecting to the server, receiving an operating system image, and other functionality can provide a more thorough test case.
