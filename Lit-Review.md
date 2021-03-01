@@ -6,9 +6,9 @@ This research paper from Fordham compared and contrasts the differences in Linux
 
 This article helps explain the issues around electronics waste. This can provide some details around the importance of reusing or repurposing technology in the enterprise wherever possible. This source also plays a smaller role in our project overall, yet still helps with providing context around some background information while also giving details we can use to legitimize this solution to a problem likely unnoticed across many large organizations. 
 
-Koscova, Jana, et al. “Degree of Bacterial Contamination of Mobile Phone and Computer Keyboard Surfaces and Efficacy of Disinfection with Chlorhexidine Digluconate and Triclosan to Its Reduction.” International Journal of Environmental Research and Public Health, MDPI, 12 Oct. 2018, www.ncbi.nlm.nih.gov/pmc/articles/PMC6210060/.
+       Koscova, Jana, et al. “Degree of Bacterial Contamination of Mobile Phone and Computer Keyboard Surfaces and Efficacy of Disinfection with Chlorhexidine Digluconate and Triclosan to Its Reduction.” International Journal of Environmental Research and Public Health, MDPI, 12 Oct. 2018, www.ncbi.nlm.nih.gov/pmc/articles/PMC6210060/.
 
-	This scientific study discusses the levels of infectious germs generally present on technology devices like keyboards and smartphones. This helps to illustrate the problem around many people touching a device during servicing, and thus adds to the explanation around why a company can benefit from having a desktop imaging solution. While much smaller in our project overall, this source helps connect our project to some relevant information around health, especially during a global health crisis where any measures to reduce contact while still allowing businesses to function is vital.
+This scientific study discusses the levels of infectious germs generally present on technology devices like keyboards and smartphones. This helps to illustrate the problem around many people touching a device during servicing, and thus adds to the explanation around why a company can benefit from having a desktop imaging solution. While much smaller in our project overall, this source helps connect our project to some relevant information around health, especially during a global health crisis where any measures to reduce contact while still allowing businesses to function is vital.
 
 # Books
 
@@ -25,7 +25,7 @@ J. Arredondo explains how Open Source software can be sold ethically and why it 
 
 B. Goodwin discusses The Department of Labor and other estimates that IT departments could shrink up to 25% within the next five years as more companies go cloud based. This is important because JJ and I are researching the economical ramifications of increasing IT expenditures and how cost savings on hardware and software could have a wide impact on the IT industry. 
 
-The Open Source Definition. (n.d.). Retrieved October 30, 2020, from https://opensource.org/osd
+       The Open Source Definition. (n.d.). Retrieved October 30, 2020, from https://opensource.org/osd
 This definition explains in detail the ins-and-outs of what Open Source truly is. Since our project centers around Open Source software, defining it and ensuring we are consistent with naming schemes and specific details will help strengthen our overall paper and project. Throughout our project paper we will likely mention Open Source and related terms often. This provides context around Open Source software in general and also gives some important guidelines around the official usage of the industry terms, capitalization, and other minor details that are still important in the large scheme. 
 
 # Software
