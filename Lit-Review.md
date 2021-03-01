@@ -12,15 +12,15 @@ Koscova, Jana, et al. “Degree of Bacterial Contamination of Mobile Phone and C
 
 # Books
 
-Fink, M. (2003). The business and economics of Linux and open source. Upper Saddle River, NJ: Prentice Hall PTR.
+       Fink, M. (2003). The business and economics of Linux and open source. Upper Saddle River, NJ: Prentice Hall PTR.
 
 M. Fink describes the history of Linux and how it can effectively transform a businesses economics and assist them in turning a profit. Most importantly, this book compares and contrasts the differences of Windows and Linux in an economic scope. Fink uses his years as an industry expert in computing technology and business economics to provide a neutral analysis of both platforms and what value they bring to businesses. This is very good for JJ and I making arguments about the economics of Windows vs Linux. 
 
-Other Sources
-Arredondo, J. (2016, December 16). How to sell an open source project ethically. Retrieved October 30, 2020, from https://boldandopen.com/how-to-sell-an-open-source-project-ethically/
+# Other Sources
+       Arredondo, J. (2016, December 16). How to sell an open source project ethically. Retrieved October 30, 2020, from https://boldandopen.com/how-to-sell-an-open-source-project-ethically/
 J. Arredondo explains how Open Source software can be sold ethically and why it is important to create a revolving door of Open Source products. This is important because we need to analyze the potential ethical constraints of using Open Source software in a for-profit business setting. While this is not what would normally be considered a “scholarly” source it gives us a 1st person look at business ethics and the role Open Source softwares plays in IT and ethics. This source helps us with our project overall since it can provide some of the crucial details around the significance and potential world impact of our project.
 
-Goodwin, B. (2013, June 17). IT departments to shrink dramatically within five years as cloud takes over. Retrieved October 08, 2020, from https://www.computerweekly.com/news/2240186146/IT-departments-to-shrink-dramatically-within-five-years-as-cloud-accelerates
+       Goodwin, B. (2013, June 17). IT departments to shrink dramatically within five years as cloud takes over. Retrieved October 08, 2020, from https://www.computerweekly.com/news/2240186146/IT-departments-to-shrink-dramatically-within-five-years-as-cloud-accelerates
 
 
 B. Goodwin discusses The Department of Labor and other estimates that IT departments could shrink up to 25% within the next five years as more companies go cloud based. This is important because JJ and I are researching the economical ramifications of increasing IT expenditures and how cost savings on hardware and software could have a wide impact on the IT industry. 
@@ -30,7 +30,7 @@ This definition explains in detail the ins-and-outs of what Open Source truly is
 
 # Software
        “Introduction.” CloneZilla Server Edition, 2021, https://clonezilla.org/clonezilla-SE/#clonezilla-se. 
-	CloneZilla Server Edition is an Open-Source, graphical program for deploying operating systems. While not as feature-rich as some of the Microsoft official solutions, this program still provides the flexibility and capability of mass replicating operating system images across multiple computers. While many different similar solutions exist, we chose this software program specifically due to its relative ease of use, so corporate IT managers can get it up and running with little frustration. 
+CloneZilla Server Edition is an Open-Source, graphical program for deploying operating systems. While not as feature-rich as some of the Microsoft official solutions, this program still provides the flexibility and capability of mass replicating operating system images across multiple computers. While many different similar solutions exist, we chose this software program specifically due to its relative ease of use, so corporate IT managers can get it up and running with little frustration. 
 
        Microsoft Services Agreement. (2020, August/September). Retrieved October 30, 2020, from https://www.microsoft.com/en-us/servicesagreement
 The Microsoft services agreement is a legal document with details about terms regarding Microsoft’s products and services. This document helps explain the legal aspects of our project and give definitions of what we can and cannot do. It provides us with the legal guidelines that we will have to follow and sets boundaries for how far we can legally cut corners economically. Since our project revolves around combining the windows desktop operating system with Open Source server software, this document provides many of the stipulations we need to follow throughout this process. Having these details are paramount to ensuring we can have both a successful project and also a legally-compliant one.
